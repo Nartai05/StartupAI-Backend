@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Handjet:wght,ELSH@100..900,2&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: "Handjet", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.handjet-text {
+  font-family: "Handjet", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500; 
+  font-style: normal;
+  font-variation-settings:
+    "ELGR" 1,
+    "ELSH" 2; 
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+
+@keyframes typingBounce {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-6px);
+    opacity: 1;
+  }
+}
+
+.typing-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #8b5cf6;
+  border-radius: 50%;
+  display: inline-block;
+  animation: typingBounce 1.4s infinite ease-in-out both;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+
+@keyframes logoFadeScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes clickRipple {
+  0% {
+    width: 0px;
+    height: 0px;
+    opacity: 1;
+    box-shadow: 0 0 10px #8b5cf6, 0 0 20px rgba(139, 92, 246, 0.6);
+  }
+  100% {
+    width: 100px;
+    height: 100px;
+    opacity: 0;
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0), 0 0 50px rgba(139, 92, 246, 0);
+    border-color: rgba(139, 92, 246, 0);
+  }
+}
+
+.click-pointer {
+  border: 2px solid #8b5cf6;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  animation: clickRipple 0.6s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+}
+
+.fade-in-lead {
+  animation: logoFadeScale 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.fade-in-sub {
+  opacity: 0;
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: 0.25s; 
+}
+
+.fade-in-btn {
+  opacity: 0;
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: 0.5s; 
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6640bd;
+}
